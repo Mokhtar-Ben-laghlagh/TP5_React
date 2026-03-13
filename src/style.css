@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+    min-height: 100vh;
+    color: #1e293b;
+}
+
+.App {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #3b82f6;
+    margin-bottom: 40px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+h2 {
+    color: #475569;
+    margin: 50px 0 20px;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+}
+
+section {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    padding: 32px;
+    margin-bottom: 32px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+input, button {
+    font-family: inherit;
+    padding: 14px 16px;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+input {
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+    background: white;
+}
+
+button {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2563eb;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Profil */
+.profil-container {
+    text-align: center;
+}
+
+.profil-container p {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    color: #334155;
+}
+
+.profil-container form {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+/* Temperature Converter */
+.temp-container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+}
+
+.temp-input-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+}
+
+.temp-input-group > div {
+    min-width: 240px;
+}
+
+.temp-input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #475569;
+    text-align: center;
+}
+
+p.result {
+    font-size: 1.2rem;
+    color: #64748b;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 16px;
+    padding: 12px;
+    background: #f1f5f9;
+    border-radius: 10px;
+}
