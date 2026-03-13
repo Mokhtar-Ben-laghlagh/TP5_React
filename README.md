@@ -1,70 +1,54 @@
-# Getting Started with Create React App
+# TP React Débutant
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Petit projet d'apprentissage React pour maîtriser les concepts de base :
 
-## Available Scripts
+- Composants fonctionnels
+- useState et gestion d'état local
+- Contexte (Context API)
+- Composants contrôlés vs non contrôlés
+- Lifting state up
+- Conversion bidirectionnelle (Celsius ↔ Fahrenheit)
+- Formulaire d'inscription simple
+- Authentification basique (connexion/déconnexion)
 
-In the project directory, you can run:
+## Aperçu des fonctionnalités
 
-### `npm start`
+| Section                     | Concept principal                              | Fichier principal                            |
+|-----------------------------|------------------------------------------------|----------------------------------------------|
+| Formulaire contrôlé         | useState + value/onChange                      | FormulaireControle.js                        |
+| Formulaire non contrôlé     | useRef                                         | FormulaireNonControle.js                     |
+| Inscription                 | Formulaire multi-champs contrôlé               | FormulaireInscription.js                     |
+| Conversion température      | Lifting state up + conversion bidirectionnelle | TemperatureConvertor.js + TemperatureInput.js|
+| Profil utilisateur          | Context API + connexion/déconnexion            | Profil.js + UtilisateurContext.js            |
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Technologies utilisées
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **React** (18+)
+- **Vite** (recommandé) ou Create React App
+- CSS vanilla (pas de framework CSS externe)
+- Police : Inter (Google Fonts)
+- Icônes : Font Awesome (CDN)
 
-### `npm test`
+## Installation & Lancement
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+# 1. Cloner le dépôt
+git clone https://github.com/VOTRE_USERNAME/tp-react-debutant.git
+cd tp-react-debutant
 
-### `npm run build`
+# 2. Installer les dépendances
+npm install
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# 3. Lancer le projet en mode développement
+npm run dev
+# ou si vous utilisez CRA :
+# npm start
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# → Ouvrir http://localhost:5173 (ou le port indiqué)
+```
+## Resultat final 
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+https://github.com/user-attachments/assets/d0deff0f-f92a-405b-b74b-16011a0bac08
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
